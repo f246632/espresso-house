@@ -1,0 +1,118 @@
+{
+  "categories": [
+    {
+      "name": "Signature Coffee",
+      "items": [
+        {
+          "name": "House Coffee",
+          "description": "Notes of chocolate, nuts and marzipan",
+          "price": "€3.50"
+        },
+        {
+          "name": "Espresso",
+          "description": "Rich Italian espresso with creamy frothed milk",
+          "price": "€2.80"
+        },
+        {
+          "name": "Caffè Latte",
+          "description": "Smooth espresso with steamed milk and vanilla syrup",
+          "price": "€4.20"
+        },
+        {
+          "name": "Caramel Latte",
+          "description": "Caffè Latte with caramel flavor, cream and caramel sauce",
+          "price": "€4.90"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Classic Italian coffee with perfectly frothed milk",
+          "price": "€3.80"
+        },
+        {
+          "name": "Flat White",
+          "description": "Double shot espresso with microfoam milk",
+          "price": "€4.10"
+        }
+      ]
+    },
+    {
+      "name": "Specialty Drinks",
+      "items": [
+        {
+          "name": "Chai Latte",
+          "description": "Aromatic spiced tea with steamed milk",
+          "price": "€4.50"
+        },
+        {
+          "name": "Iced Schoko Latte",
+          "description": "Cold chocolate latte with ice",
+          "price": "€3.90",
+          "special": "Monthly Special"
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Japanese green tea with steamed milk",
+          "price": "€4.70"
+        }
+      ]
+    },
+    {
+      "name": "Swedish Bakery",
+      "items": [
+        {
+          "name": "Cinnamon Bun",
+          "description": "Legendary Swedish cinnamon roll from our own bakery",
+          "price": "€3.50"
+        },
+        {
+          "name": "Croissant",
+          "description": "Buttery French croissant, freshly baked",
+          "price": "€2.90"
+        },
+        {
+          "name": "Focaccia",
+          "description": "Crispy focaccia with mozzarella, cream cheese, kale pesto, gouda and arugula",
+          "price": "€5.90"
+        },
+        {
+          "name": "Pretzel",
+          "description": "Traditional German pretzel",
+          "price": "€2.50"
+        },
+        {
+          "name": "Breakfast Sandwich",
+          "description": "Croissant with tomato, mozzarella, pesto and arugula",
+          "price": "€5.50"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast & More",
+      "items": [
+        {
+          "name": "Yogurt Bowl",
+          "description": "Greek yogurt with fresh berries and granola",
+          "price": "€4.90"
+        },
+        {
+          "name": "Avocado Toast",
+          "description": "Sourdough with smashed avocado and seeds",
+          "price": "€6.50"
+        },
+        {
+          "name": "Porridge",
+          "description": "Warm oat porridge with toppings",
+          "price": "€4.50"
+        }
+      ]
+    }
+  ],
+  "features": [
+    "Große Auswahl an Teesorten",
+    "Gute Desserts",
+    "Guter Kaffee",
+    "Frühstück",
+    "Allein speisen",
+    "Geeignet zum Arbeiten am Laptop"
+  ]
+}

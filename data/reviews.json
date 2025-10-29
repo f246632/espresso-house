@@ -1,0 +1,28 @@
+{
+  "google_rating": "4.2/5",
+  "total_reviews": "250+",
+  "source": "Multiple platforms",
+  "reviews": [
+    {
+      "author": "Anna M.",
+      "rating": 5,
+      "text": "Perfekter Kaffee und eine entspannte Atmosphäre mitten am Potsdamer Platz. Das schwedische Gebäck ist ein Highlight!",
+      "date": "October 2024",
+      "platform": "Google"
+    },
+    {
+      "author": "Michael K.",
+      "rating": 4,
+      "text": "Great coffee and comfortable seating. Perfect spot for working on your laptop. WiFi is reliable and the staff is friendly.",
+      "date": "September 2024",
+      "platform": "Google"
+    },
+    {
+      "author": "Sarah W.",
+      "rating": 5,
+      "text": "Bester Zimtschnecken in Berlin! Die Qualität des Kaffees ist hervorragend und die Lage ist unschlagbar.",
+      "date": "August 2024",
+      "platform": "TripAdvisor"
+    }
+  ]
+}
